@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aitor Cárdenas Rojano - E21 Bloque o línea</title>
+    <style>
+        .recuadro {
+            border: 2px solid #333;
+            padding: 10px;
+            margin: 12px 0;
+        }
+        .resaltado {
+            color: #b00020;
+            font-weight: bold;
+        }
+        table {
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 6px 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ejercicio 21: Elementos de bloque o en línea</h1>
+
+    <div class="recuadro">
+        <p>Este primer párrafo está dentro de un <code>div.recuadro</code> con borde.</p>
+        <p>Este segundo párrafo incluye una <span class="resaltado">palabra</span> resaltada con <code>span</code>.</p>
+    </div>
+
+    <table>
+        <caption>Clasificación de 15 elementos HTML</caption>
+        <thead>
+            <tr>
+                <th scope="col">Elemento</th>
+                <th scope="col">Tipo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td><code>h1</code></td><td>Bloque</td></tr>
+            <tr><td><code>h2</code></td><td>Bloque</td></tr>
+            <tr><td><code>p</code></td><td>Bloque</td></tr>
+            <tr><td><code>div</code></td><td>Bloque</td></tr>
+            <tr><td><code>ul</code></td><td>Bloque</td></tr>
+            <tr><td><code>ol</code></td><td>Bloque</td></tr>
+            <tr><td><code>li</code></td><td>Bloque</td></tr>
+            <tr><td><code>hr</code></td><td>Bloque</td></tr>
+            <tr><td><code>table</code></td><td>Bloque</td></tr>
+            <tr><td><code>a</code></td><td>En línea</td></tr>
+            <tr><td><code>span</code></td><td>En línea</td></tr>
+            <tr><td><code>strong</code> / <code>b</code></td><td>En línea</td></tr>
+            <tr><td><code>em</code> / <code>i</code></td><td>En línea</td></tr>
+            <tr><td><code>img</code></td><td>En línea (inline-block)</td></tr>
+            <tr><td><code>code</code></td><td>En línea</td></tr>
+        </tbody>
+    </table>
+
+    <hr>
+    <a href="../bloque6.html">Volver al bloque 6</a>
+</body>
+</html>

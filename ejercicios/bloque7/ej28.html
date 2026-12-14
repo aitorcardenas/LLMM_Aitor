@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aitor Cárdenas Rojano - E28 Matrícula</title>
+</head>
+<body>
+    <h1>Formulario de matrícula (E28)</h1>
+    <form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Datos personales</legend>
+            <p>
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </p>
+            <p>
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+            </p>
+            <p>
+                <label for="foto">Foto de carné:</label>
+                <input type="file" id="foto" name="foto" accept="image/*" required>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Datos académicos</legend>
+            <p>
+                <label for="ciclo">Ciclo formativo:</label>
+                <select id="ciclo" name="ciclo" required>
+                    <option value="">Selecciona un ciclo</option>
+                    <option value="dam">1.º DAM</option>
+                    <option value="daw">1.º DAW</option>
+                    <option value="asir">1.º ASIR</option>
+                </select>
+            </p>
+            <p>
+                <label for="turno">Turno:</label>
+                <input type="radio" id="manana" name="turno" value="manana" checked>
+                <label for="manana">Mañana</label>
+                <input type="radio" id="tarde" name="turno" value="tarde">
+                <label for="tarde">Tarde</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Módulos en los que se matricula</legend>
+            <label><input type="checkbox" name="modulos" value="llmm"> Lenguajes de Marcas</label><br>
+            <label><input type="checkbox" name="modulos" value="prog"> Programación</label><br>
+            <label><input type="checkbox" name="modulos" value="bbdd"> Bases de Datos</label><br>
+            <label><input type="checkbox" name="modulos" value="sistemas"> Sistemas Informáticos</label>
+        </fieldset>
+
+        <p>
+            <label><input type="checkbox" name="condiciones" required> Acepto las condiciones de matrícula</label>
+        </p>
+
+        <button type="submit">Enviar matrícula</button>
+        <button type="reset">Borrar</button>
+    </form>
+    <hr>
+    <a href="../bloque7.html">Volver al bloque 7</a>
+</body>
+</html>

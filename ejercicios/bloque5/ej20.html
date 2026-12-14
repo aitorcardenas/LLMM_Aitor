@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aitor Cárdenas Rojano - E20 Tabla combinada</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            text-align: center;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 10px 16px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ejercicio 20: Tabla con celdas combinadas</h1>
+    <table>
+        <caption>Ejemplo de tabla con rowspan y colspan</caption>
+        <thead>
+            <tr>
+                <th scope="col" rowspan="2">Categoría</th>
+                <th scope="col" colspan="2">Trimestre 1</th>
+                <th scope="col" rowspan="2">Total</th>
+            </tr>
+            <tr>
+                <th scope="col">Teoría</th>
+                <th scope="col">Práctica</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">HTML</th>
+                <td>8</td>
+                <td>9</td>
+                <td>8.5</td>
+            </tr>
+            <tr>
+                <th scope="row">CSS</th>
+                <td>7</td>
+                <td>8</td>
+                <td>7.5</td>
+            </tr>
+        </tbody>
+    </table>
+    <hr>
+    <a href="../bloque5.html">Volver al bloque 5</a>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aitor Cárdenas Rojano - E39 Periódico</title>
+</head>
+<body>
+    <header>
+        <h1>El Periódico de 1.º DAM</h1>
+        <nav aria-label="Secciones">
+            <a href="#actualidad">Actualidad</a> |
+            <a href="#tecnologia">Tecnología</a> |
+            <a href="#cultura">Cultura</a>
+        </nav>
+        <form role="search">
+            <label for="buscar">Buscar:</label>
+            <input type="search" id="buscar" name="q">
+            <button type="submit">Ir</button>
+        </form>
+    </header>
+
+    <main id="actualidad">
+        <article>
+            <header>
+                <h2>Avanza el aprendizaje de HTML5 en 1.º DAM</h2>
+                <time datetime="2026-12-03">3 de diciembre de 2026</time>
+            </header>
+            <p>El alumnado practica la estructura semántica de páginas web modernas.</p>
+            <footer>
+                <address>Por Aitor Cárdenas</address>
+            </footer>
+            <section aria-label="Comentarios">
+                <h3>Comentarios</h3>
+                <article>
+                    <p><strong>María:</strong> Muy útil para entender <code>article</code> y <code>aside</code>.</p>
+                </article>
+                <article>
+                    <p><strong>Carlos:</strong> El panel Accessibility de DevTools ayuda mucho.</p>
+                </article>
+            </section>
+        </article>
+
+        <article id="tecnologia">
+            <header>
+                <h2>Nuevas herramientas en el aula</h2>
+                <time datetime="2026-12-02">2 de diciembre de 2026</time>
+            </header>
+            <p>Live Server y el validador W3C facilitan detectar errores al instante.</p>
+            <footer>
+                <address>Por Redacción</address>
+            </footer>
+        </article>
+
+        <article id="cultura">
+            <header>
+                <h2>Historia de la programación</h2>
+                <time datetime="2026-12-01">1 de diciembre de 2026</time>
+            </header>
+            <p>Recordamos el legado de Ada Lovelace en el siglo XIX.</p>
+            <footer>
+                <address>Por Redacción</address>
+            </footer>
+        </article>
+
+        <aside aria-label="Lo más leído">
+            <h2>Lo más leído</h2>
+            <ol>
+                <li>Guía de HTML paso a paso</li>
+                <li>Cómo validar con W3C</li>
+                <li>Atajos de VS Code</li>
+            </ol>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2026 El Periódico de 1.º DAM</p>
+    </footer>
+    <hr>
+    <a href="../bloque6.html">Volver al bloque 6</a>
+</body>
+</html>

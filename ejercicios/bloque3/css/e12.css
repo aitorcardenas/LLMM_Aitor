@@ -1,0 +1,16 @@
+h1 {
+    color: navy;
+    text-align: center;
+}
+
+h2 {
+    color: #8b0000;
+}
+
+p {
+    font-family: Georgia, serif;
+}
+
+.destacado-fondo {
+    background-color: rgba(173, 216, 230, 0.35);
+}

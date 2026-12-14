@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aitor Cárdenas Rojano - E17 Multimedia</title>
+    <!--
+        Nota sobre autoplay:
+        Los navegadores modernos bloquean el autoplay con sonido para no molestar al usuario.
+        Con autoplay + muted sí se reproduce automáticamente; sin muted queda pausado hasta que el usuario interactúa.
+    -->
+</head>
+<body>
+    <h1>Multimedia (E17)</h1>
+
+    <h2>Vídeo HTML5</h2>
+    <video controls width="400" poster="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/240px-HTML5_logo_and_wordmark.svg.png">
+        <source src="media/video.mp4" type="video/mp4">
+        <source src="media/video.webm" type="video/webm">
+        Tu navegador no soporta la etiqueta video.
+    </video>
+
+    <h2>Audio HTML5</h2>
+    <audio controls>
+        <source src="media/audio.mp3" type="audio/mpeg">
+        Tu navegador no soporta la etiqueta audio.
+    </audio>
+
+    <h2>Vídeo de YouTube</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vídeo de ejemplo de YouTube" allowfullscreen></iframe>
+
+    <h2>Mapa de Google Maps</h2>
+    <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-3.7038%2C40.4168%2C-3.7038%2C40.4168" width="400" height="300" title="Mapa de ubicación"></iframe>
+
+    <hr>
+    <a href="../bloque4.html">Volver al bloque 4</a>
+</body>
+</html>
